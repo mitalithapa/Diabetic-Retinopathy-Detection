@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers
+tokenizers
+pandas
+numpy
+autocorrect
+scikit-learn
+matplotlib
+streamlit

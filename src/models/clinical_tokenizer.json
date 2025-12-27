@@ -1,0 +1,1628 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "[UNK]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "[CLS]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "[SEP]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "[PAD]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 4,
+      "content": "[MASK]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Whitespace"
+  },
+  "post_processor": null,
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": "[UNK]",
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "[UNK]": 0,
+      "[CLS]": 1,
+      "[SEP]": 2,
+      "[PAD]": 3,
+      "[MASK]": 4,
+      "(": 5,
+      ")": 6,
+      ",": 7,
+      "-": 8,
+      ".": 9,
+      "1": 10,
+      "A": 11,
+      "C": 12,
+      "D": 13,
+      "E": 14,
+      "F": 15,
+      "H": 16,
+      "I": 17,
+      "M": 18,
+      "N": 19,
+      "O": 20,
+      "P": 21,
+      "R": 22,
+      "S": 23,
+      "T": 24,
+      "U": 25,
+      "V": 26,
+      "a": 27,
+      "b": 28,
+      "c": 29,
+      "d": 30,
+      "e": 31,
+      "f": 32,
+      "g": 33,
+      "h": 34,
+      "i": 35,
+      "k": 36,
+      "l": 37,
+      "m": 38,
+      "n": 39,
+      "o": 40,
+      "p": 41,
+      "r": 42,
+      "s": 43,
+      "t": 44,
+      "u": 45,
+      "v": 46,
+      "w": 47,
+      "x": 48,
+      "y": 49,
+      "z": 50,
+      "re": 51,
+      "at": 52,
+      "in": 53,
+      "en": 54,
+      "ar": 55,
+      "sc": 56,
+      "ul": 57,
+      "er": 58,
+      "is": 59,
+      "on": 60,
+      "ati": 61,
+      "or": 62,
+      "ear": 63,
+      "an": 64,
+      "he": 65,
+      "al": 66,
+      "year": 67,
+      "Re": 68,
+      "ac": 69,
+      "ula": 70,
+      "acula": 71,
+      "ry": 72,
+      "ation": 73,
+      "se": 74,
+      "es": 75,
+      "it": 76,
+      "and": 77,
+      "Macula": 78,
+      "dry": 79,
+      "fl": 80,
+      "reen": 81,
+      "screen": 82,
+      "Rescreen": 83,
+      "flat": 84,
+      "fer": 85,
+      "asc": 86,
+      "no": 87,
+      "vasc": 88,
+      "ular": 89,
+      "vascular": 90,
+      "ent": 91,
+      "hem": 92,
+      "ve": 93,
+      "ly": 94,
+      "ovascular": 95,
+      "ag": 96,
+      "hag": 97,
+      "rhag": 98,
+      "orrhag": 99,
+      "hemorrhag": 100,
+      "ow": 101,
+      "of": 102,
+      "tin": 103,
+      "retin": 104,
+      "ev": 105,
+      "ist": 106,
+      "ic": 107,
+      "ne": 108,
+      "DR": 109,
+      "sp": 110,
+      "ig": 111,
+      "How": 112,
+      "seen": 113,
+      "ever": 114,
+      "However": 115,
+      "tr": 116,
+      "ot": 117,
+      "py": 118,
+      "Mon": 119,
+      "yearly": 120,
+      "itor": 121,
+      "Monitor": 122,
+      "ser": 123,
+      "ci": 124,
+      "eci": 125,
+      "to": 126,
+      "alist": 127,
+      "Refer": 128,
+      "speci": 129,
+      "specialist": 130,
+      "du": 131,
+      "ed": 132,
+      "am": 133,
+      "xam": 134,
+      "ination": 135,
+      "xamination": 136,
+      "ing": 137,
+      "retinal": 138,
+      "ou": 139,
+      "ous": 140,
+      "NV": 141,
+      "iz": 142,
+      "ovasculariz": 143,
+      "neovasculariz": 144,
+      "neovascularization": 145,
+      "Pati": 146,
+      "Patient": 147,
+      "pre": 148,
+      "PDR": 149,
+      "hemorrhage": 150,
+      "ro": 151,
+      "ce": 152,
+      "ence": 153,
+      "if": 154,
+      "hemorrhages": 155,
+      "rovascular": 156,
+      "ates": 157,
+      "ign": 158,
+      ").": 159,
+      "mic": 160,
+      "ch": 161,
+      "ges": 162,
+      "anges": 163,
+      "changes": 164,
+      "aretinal": 165,
+      "intr": 166,
+      "intraretinal": 167,
+      "The": 168,
+      "how": 169,
+      "show": 170,
+      "retina": 171,
+      "shows": 172,
+      "sent": 173,
+      "wit": 174,
+      "present": 175,
+      "with": 176,
+      "presents": 177,
+      "Im": 178,
+      "apy": 179,
+      "aser": 180,
+      "her": 181,
+      "iat": 182,
+      "laser": 183,
+      "med": 184,
+      "ther": 185,
+      "Immed": 186,
+      "iate": 187,
+      "therapy": 188,
+      "Immediate": 189,
+      "seve": 190,
+      "severe": 191,
+      "Fu": 192,
+      "de": 193,
+      "mon": 194,
+      "ndu": 195,
+      "opy": 196,
+      "str": 197,
+      "scopy": 198,
+      "Fundu": 199,
+      "demon": 200,
+      "strates": 201,
+      "Funduscopy": 202,
+      "demonstrates": 203,
+      "NPDR": 204,
+      "NVD": 205,
+      "Ob": 206,
+      "examination": 207,
+      "ring": 208,
+      "ved": 209,
+      "served": 210,
+      "during": 211,
+      "Observed": 212,
+      "Examination": 213,
+      "reve": 214,
+      "als": 215,
+      "reveals": 216,
+      "vit": 217,
+      "reous": 218,
+      "vitreous": 219,
+      "Ur": 220,
+      "gent": 221,
+      "ral": 222,
+      "refer": 223,
+      "Urgent": 224,
+      "referral": 225,
+      "brovascular": 226,
+      "fi": 227,
+      "ifer": 228,
+      "lifer": 229,
+      "pro": 230,
+      "fibrovascular": 231,
+      "liferation": 232,
+      "proliferation": 233,
+      "Sign": 234,
+      "ad": 235,
+      "be": 236,
+      "macula": 237,
+      "the": 238,
+      "ted": 239,
+      "ven": 240,
+      "ant": 241,
+      "noted": 242,
+      "icant": 243,
+      "ificant": 244,
+      "Significant": 245,
+      "ading": 246,
+      "beading": 247,
+      "venous": 248,
+      "dot": 249,
+      "el": 250,
+      "whe": 251,
+      "sewhe": 252,
+      "NVE": 253,
+      "elsewhe": 254,
+      "elsewhere": 255,
+      "Hist": 256,
+      "bu": 257,
+      "cu": 258,
+      "nt": 259,
+      "rre": 260,
+      "ory": 261,
+      "History": 262,
+      "but": 263,
+      "curre": 264,
+      "ntly": 265,
+      "currently": 266,
+      "for": 267,
+      "gati": 268,
+      "negati": 269,
+      "negative": 270,
+      "Ab": 271,
+      "sence": 272,
+      "Absence": 273,
+      "hig": 274,
+      "ris": 275,
+      "preretinal": 276,
+      "high": 277,
+      "risk": 278,
+      "eu": 279,
+      "ms": 280,
+      "sms": 281,
+      "aneu": 282,
+      "rysms": 283,
+      "roaneu": 284,
+      "microaneu": 285,
+      "microaneurysms": 286,
+      "Cl": 287,
+      "Clear": 288,
+      "No": 289,
+      "dence": 290,
+      "idence": 291,
+      "evidence": 292,
+      "dif": 293,
+      "fu": 294,
+      "diffu": 295,
+      "diffuse": 296,
+      "isc": 297,
+      "hemic": 298,
+      "ischemic": 299,
+      "il": 300,
+      "mil": 301,
+      "mild": 302,
+      "IR": 303,
+      "MA": 304,
+      "ab": 305,
+      "ies": 306,
+      "mal": 307,
+      "nor": 308,
+      "ities": 309,
+      "microvascular": 310,
+      "IRMA": 311,
+      "abnor": 312,
+      "malities": 313,
+      "abnormalities": 314,
+      "are": 315,
+      "rare": 316,
+      "sign": 317,
+      "early": 318,
+      "signs": 319,
+      "eat": 320,
+      "feat": 321,
+      "ure": 322,
+      "feature": 323,
+      "features": 324,
+      "ere": 325,
+      "tere": 326,
+      "attere": 327,
+      "scattere": 328,
+      "scattered": 329,
+      "dates": 330,
+      "ex": 331,
+      "har": 332,
+      "udates": 333,
+      "exudates": 334,
+      "hard": 335,
+      "cot": 336,
+      "ol": 337,
+      "ool": 338,
+      "ton": 339,
+      "wool": 340,
+      "spot": 341,
+      "cotton": 342,
+      "spots": 343,
+      "bl": 344,
+      "blot": 345,
+      "ip": 346,
+      "le": 347,
+      "mul": 348,
+      "tip": 349,
+      "multip": 350,
+      "multiple": 351
+    },
+    "merges": [
+      [
+        "r",
+        "e"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "i",
+        "n"
+      ],
+      [
+        "e",
+        "n"
+      ],
+      [
+        "a",
+        "r"
+      ],
+      [
+        "s",
+        "c"
+      ],
+      [
+        "u",
+        "l"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "i",
+        "s"
+      ],
+      [
+        "o",
+        "n"
+      ],
+      [
+        "at",
+        "i"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "e",
+        "ar"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "h",
+        "e"
+      ],
+      [
+        "a",
+        "l"
+      ],
+      [
+        "y",
+        "ear"
+      ],
+      [
+        "R",
+        "e"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "ul",
+        "a"
+      ],
+      [
+        "ac",
+        "ula"
+      ],
+      [
+        "r",
+        "y"
+      ],
+      [
+        "ati",
+        "on"
+      ],
+      [
+        "s",
+        "e"
+      ],
+      [
+        "e",
+        "s"
+      ],
+      [
+        "i",
+        "t"
+      ],
+      [
+        "an",
+        "d"
+      ],
+      [
+        "M",
+        "acula"
+      ],
+      [
+        "d",
+        "ry"
+      ],
+      [
+        "f",
+        "l"
+      ],
+      [
+        "re",
+        "en"
+      ],
+      [
+        "sc",
+        "reen"
+      ],
+      [
+        "Re",
+        "screen"
+      ],
+      [
+        "fl",
+        "at"
+      ],
+      [
+        "f",
+        "er"
+      ],
+      [
+        "a",
+        "sc"
+      ],
+      [
+        "n",
+        "o"
+      ],
+      [
+        "v",
+        "asc"
+      ],
+      [
+        "ul",
+        "ar"
+      ],
+      [
+        "vasc",
+        "ular"
+      ],
+      [
+        "en",
+        "t"
+      ],
+      [
+        "he",
+        "m"
+      ],
+      [
+        "v",
+        "e"
+      ],
+      [
+        "l",
+        "y"
+      ],
+      [
+        "o",
+        "vascular"
+      ],
+      [
+        "a",
+        "g"
+      ],
+      [
+        "h",
+        "ag"
+      ],
+      [
+        "r",
+        "hag"
+      ],
+      [
+        "or",
+        "rhag"
+      ],
+      [
+        "hem",
+        "orrhag"
+      ],
+      [
+        "o",
+        "w"
+      ],
+      [
+        "o",
+        "f"
+      ],
+      [
+        "t",
+        "in"
+      ],
+      [
+        "re",
+        "tin"
+      ],
+      [
+        "e",
+        "v"
+      ],
+      [
+        "is",
+        "t"
+      ],
+      [
+        "i",
+        "c"
+      ],
+      [
+        "n",
+        "e"
+      ],
+      [
+        "D",
+        "R"
+      ],
+      [
+        "s",
+        "p"
+      ],
+      [
+        "i",
+        "g"
+      ],
+      [
+        "H",
+        "ow"
+      ],
+      [
+        "se",
+        "en"
+      ],
+      [
+        "ev",
+        "er"
+      ],
+      [
+        "How",
+        "ever"
+      ],
+      [
+        "t",
+        "r"
+      ],
+      [
+        "o",
+        "t"
+      ],
+      [
+        "p",
+        "y"
+      ],
+      [
+        "M",
+        "on"
+      ],
+      [
+        "year",
+        "ly"
+      ],
+      [
+        "it",
+        "or"
+      ],
+      [
+        "Mon",
+        "itor"
+      ],
+      [
+        "s",
+        "er"
+      ],
+      [
+        "c",
+        "i"
+      ],
+      [
+        "e",
+        "ci"
+      ],
+      [
+        "t",
+        "o"
+      ],
+      [
+        "al",
+        "ist"
+      ],
+      [
+        "Re",
+        "fer"
+      ],
+      [
+        "sp",
+        "eci"
+      ],
+      [
+        "speci",
+        "alist"
+      ],
+      [
+        "d",
+        "u"
+      ],
+      [
+        "e",
+        "d"
+      ],
+      [
+        "a",
+        "m"
+      ],
+      [
+        "x",
+        "am"
+      ],
+      [
+        "in",
+        "ation"
+      ],
+      [
+        "xam",
+        "ination"
+      ],
+      [
+        "in",
+        "g"
+      ],
+      [
+        "retin",
+        "al"
+      ],
+      [
+        "o",
+        "u"
+      ],
+      [
+        "ou",
+        "s"
+      ],
+      [
+        "N",
+        "V"
+      ],
+      [
+        "i",
+        "z"
+      ],
+      [
+        "ovascular",
+        "iz"
+      ],
+      [
+        "ne",
+        "ovasculariz"
+      ],
+      [
+        "neovasculariz",
+        "ation"
+      ],
+      [
+        "P",
+        "ati"
+      ],
+      [
+        "Pati",
+        "ent"
+      ],
+      [
+        "p",
+        "re"
+      ],
+      [
+        "P",
+        "DR"
+      ],
+      [
+        "hemorrhag",
+        "e"
+      ],
+      [
+        "r",
+        "o"
+      ],
+      [
+        "c",
+        "e"
+      ],
+      [
+        "en",
+        "ce"
+      ],
+      [
+        "i",
+        "f"
+      ],
+      [
+        "hemorrhag",
+        "es"
+      ],
+      [
+        "r",
+        "ovascular"
+      ],
+      [
+        "at",
+        "es"
+      ],
+      [
+        "ig",
+        "n"
+      ],
+      [
+        ")",
+        "."
+      ],
+      [
+        "m",
+        "ic"
+      ],
+      [
+        "c",
+        "h"
+      ],
+      [
+        "g",
+        "es"
+      ],
+      [
+        "an",
+        "ges"
+      ],
+      [
+        "ch",
+        "anges"
+      ],
+      [
+        "a",
+        "retinal"
+      ],
+      [
+        "in",
+        "tr"
+      ],
+      [
+        "intr",
+        "aretinal"
+      ],
+      [
+        "T",
+        "he"
+      ],
+      [
+        "h",
+        "ow"
+      ],
+      [
+        "s",
+        "how"
+      ],
+      [
+        "retin",
+        "a"
+      ],
+      [
+        "show",
+        "s"
+      ],
+      [
+        "s",
+        "ent"
+      ],
+      [
+        "w",
+        "it"
+      ],
+      [
+        "pre",
+        "sent"
+      ],
+      [
+        "wit",
+        "h"
+      ],
+      [
+        "present",
+        "s"
+      ],
+      [
+        "I",
+        "m"
+      ],
+      [
+        "a",
+        "py"
+      ],
+      [
+        "a",
+        "ser"
+      ],
+      [
+        "h",
+        "er"
+      ],
+      [
+        "i",
+        "at"
+      ],
+      [
+        "l",
+        "aser"
+      ],
+      [
+        "m",
+        "ed"
+      ],
+      [
+        "t",
+        "her"
+      ],
+      [
+        "Im",
+        "med"
+      ],
+      [
+        "iat",
+        "e"
+      ],
+      [
+        "ther",
+        "apy"
+      ],
+      [
+        "Immed",
+        "iate"
+      ],
+      [
+        "se",
+        "ve"
+      ],
+      [
+        "seve",
+        "re"
+      ],
+      [
+        "F",
+        "u"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "m",
+        "on"
+      ],
+      [
+        "n",
+        "du"
+      ],
+      [
+        "o",
+        "py"
+      ],
+      [
+        "s",
+        "tr"
+      ],
+      [
+        "sc",
+        "opy"
+      ],
+      [
+        "Fu",
+        "ndu"
+      ],
+      [
+        "de",
+        "mon"
+      ],
+      [
+        "str",
+        "ates"
+      ],
+      [
+        "Fundu",
+        "scopy"
+      ],
+      [
+        "demon",
+        "strates"
+      ],
+      [
+        "N",
+        "PDR"
+      ],
+      [
+        "NV",
+        "D"
+      ],
+      [
+        "O",
+        "b"
+      ],
+      [
+        "e",
+        "xamination"
+      ],
+      [
+        "r",
+        "ing"
+      ],
+      [
+        "ve",
+        "d"
+      ],
+      [
+        "ser",
+        "ved"
+      ],
+      [
+        "du",
+        "ring"
+      ],
+      [
+        "Ob",
+        "served"
+      ],
+      [
+        "E",
+        "xamination"
+      ],
+      [
+        "re",
+        "ve"
+      ],
+      [
+        "al",
+        "s"
+      ],
+      [
+        "reve",
+        "als"
+      ],
+      [
+        "v",
+        "it"
+      ],
+      [
+        "re",
+        "ous"
+      ],
+      [
+        "vit",
+        "reous"
+      ],
+      [
+        "U",
+        "r"
+      ],
+      [
+        "g",
+        "ent"
+      ],
+      [
+        "r",
+        "al"
+      ],
+      [
+        "re",
+        "fer"
+      ],
+      [
+        "Ur",
+        "gent"
+      ],
+      [
+        "refer",
+        "ral"
+      ],
+      [
+        "b",
+        "rovascular"
+      ],
+      [
+        "f",
+        "i"
+      ],
+      [
+        "i",
+        "fer"
+      ],
+      [
+        "l",
+        "ifer"
+      ],
+      [
+        "p",
+        "ro"
+      ],
+      [
+        "fi",
+        "brovascular"
+      ],
+      [
+        "lifer",
+        "ation"
+      ],
+      [
+        "pro",
+        "liferation"
+      ],
+      [
+        "S",
+        "ign"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "b",
+        "e"
+      ],
+      [
+        "m",
+        "acula"
+      ],
+      [
+        "t",
+        "he"
+      ],
+      [
+        "t",
+        "ed"
+      ],
+      [
+        "v",
+        "en"
+      ],
+      [
+        "an",
+        "t"
+      ],
+      [
+        "no",
+        "ted"
+      ],
+      [
+        "ic",
+        "ant"
+      ],
+      [
+        "if",
+        "icant"
+      ],
+      [
+        "Sign",
+        "ificant"
+      ],
+      [
+        "ad",
+        "ing"
+      ],
+      [
+        "be",
+        "ading"
+      ],
+      [
+        "ven",
+        "ous"
+      ],
+      [
+        "d",
+        "ot"
+      ],
+      [
+        "e",
+        "l"
+      ],
+      [
+        "w",
+        "he"
+      ],
+      [
+        "se",
+        "whe"
+      ],
+      [
+        "NV",
+        "E"
+      ],
+      [
+        "el",
+        "sewhe"
+      ],
+      [
+        "elsewhe",
+        "re"
+      ],
+      [
+        "H",
+        "ist"
+      ],
+      [
+        "b",
+        "u"
+      ],
+      [
+        "c",
+        "u"
+      ],
+      [
+        "n",
+        "t"
+      ],
+      [
+        "r",
+        "re"
+      ],
+      [
+        "or",
+        "y"
+      ],
+      [
+        "Hist",
+        "ory"
+      ],
+      [
+        "bu",
+        "t"
+      ],
+      [
+        "cu",
+        "rre"
+      ],
+      [
+        "nt",
+        "ly"
+      ],
+      [
+        "curre",
+        "ntly"
+      ],
+      [
+        "f",
+        "or"
+      ],
+      [
+        "g",
+        "ati"
+      ],
+      [
+        "ne",
+        "gati"
+      ],
+      [
+        "negati",
+        "ve"
+      ],
+      [
+        "A",
+        "b"
+      ],
+      [
+        "s",
+        "ence"
+      ],
+      [
+        "Ab",
+        "sence"
+      ],
+      [
+        "h",
+        "ig"
+      ],
+      [
+        "r",
+        "is"
+      ],
+      [
+        "pre",
+        "retinal"
+      ],
+      [
+        "hig",
+        "h"
+      ],
+      [
+        "ris",
+        "k"
+      ],
+      [
+        "e",
+        "u"
+      ],
+      [
+        "m",
+        "s"
+      ],
+      [
+        "s",
+        "ms"
+      ],
+      [
+        "an",
+        "eu"
+      ],
+      [
+        "ry",
+        "sms"
+      ],
+      [
+        "ro",
+        "aneu"
+      ],
+      [
+        "mic",
+        "roaneu"
+      ],
+      [
+        "microaneu",
+        "rysms"
+      ],
+      [
+        "C",
+        "l"
+      ],
+      [
+        "Cl",
+        "ear"
+      ],
+      [
+        "N",
+        "o"
+      ],
+      [
+        "d",
+        "ence"
+      ],
+      [
+        "i",
+        "dence"
+      ],
+      [
+        "ev",
+        "idence"
+      ],
+      [
+        "d",
+        "if"
+      ],
+      [
+        "f",
+        "u"
+      ],
+      [
+        "dif",
+        "fu"
+      ],
+      [
+        "diffu",
+        "se"
+      ],
+      [
+        "i",
+        "sc"
+      ],
+      [
+        "hem",
+        "ic"
+      ],
+      [
+        "isc",
+        "hemic"
+      ],
+      [
+        "i",
+        "l"
+      ],
+      [
+        "m",
+        "il"
+      ],
+      [
+        "mil",
+        "d"
+      ],
+      [
+        "I",
+        "R"
+      ],
+      [
+        "M",
+        "A"
+      ],
+      [
+        "a",
+        "b"
+      ],
+      [
+        "i",
+        "es"
+      ],
+      [
+        "m",
+        "al"
+      ],
+      [
+        "n",
+        "or"
+      ],
+      [
+        "it",
+        "ies"
+      ],
+      [
+        "mic",
+        "rovascular"
+      ],
+      [
+        "IR",
+        "MA"
+      ],
+      [
+        "ab",
+        "nor"
+      ],
+      [
+        "mal",
+        "ities"
+      ],
+      [
+        "abnor",
+        "malities"
+      ],
+      [
+        "a",
+        "re"
+      ],
+      [
+        "r",
+        "are"
+      ],
+      [
+        "s",
+        "ign"
+      ],
+      [
+        "ear",
+        "ly"
+      ],
+      [
+        "sign",
+        "s"
+      ],
+      [
+        "e",
+        "at"
+      ],
+      [
+        "f",
+        "eat"
+      ],
+      [
+        "u",
+        "re"
+      ],
+      [
+        "feat",
+        "ure"
+      ],
+      [
+        "feature",
+        "s"
+      ],
+      [
+        "e",
+        "re"
+      ],
+      [
+        "t",
+        "ere"
+      ],
+      [
+        "at",
+        "tere"
+      ],
+      [
+        "sc",
+        "attere"
+      ],
+      [
+        "scattere",
+        "d"
+      ],
+      [
+        "d",
+        "ates"
+      ],
+      [
+        "e",
+        "x"
+      ],
+      [
+        "h",
+        "ar"
+      ],
+      [
+        "u",
+        "dates"
+      ],
+      [
+        "ex",
+        "udates"
+      ],
+      [
+        "har",
+        "d"
+      ],
+      [
+        "c",
+        "ot"
+      ],
+      [
+        "o",
+        "l"
+      ],
+      [
+        "o",
+        "ol"
+      ],
+      [
+        "t",
+        "on"
+      ],
+      [
+        "w",
+        "ool"
+      ],
+      [
+        "sp",
+        "ot"
+      ],
+      [
+        "cot",
+        "ton"
+      ],
+      [
+        "spot",
+        "s"
+      ],
+      [
+        "b",
+        "l"
+      ],
+      [
+        "bl",
+        "ot"
+      ],
+      [
+        "i",
+        "p"
+      ],
+      [
+        "l",
+        "e"
+      ],
+      [
+        "m",
+        "ul"
+      ],
+      [
+        "t",
+        "ip"
+      ],
+      [
+        "mul",
+        "tip"
+      ],
+      [
+        "multip",
+        "le"
+      ]
+    ]
+  }
+}
